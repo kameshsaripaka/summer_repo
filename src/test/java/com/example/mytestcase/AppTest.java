@@ -20,7 +20,9 @@ public class AppTest {
     public void setup() {
         // Automatically download correct ChromeDriver
         WebDriverManager.chromedriver().setup();
+        
         ChromeOptions options = new ChromeOptions();
+        
         options.addArguments("--headless");               // run without GUI on the target platform
         options.addArguments("--no-sandbox");             // required in Docker/WSL
         options.addArguments("--disable-dev-shm-usage");  // prevent crashes on small /dev/shm        
@@ -36,7 +38,7 @@ public class AppTest {
         driver.get("https://www.google.com");
         assertTrue(driver.getTitle().contains("Google"), "Title should contain Google");
         System.out.println("Today's date is: " + new java.util.Date());
-        System.out.println("Jamal Tisha Rani Shobha");
+        System.out.println("steven bob shaheen dhanya jaya swathi vino");
         System.out.println("Our New Test Case....");
         System.out.println("Page title: " + driver.getTitle());
         if(driver.getTitle().contains("Google")) 
